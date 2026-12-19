@@ -1,0 +1,25 @@
+{
+ "slug": "manvs100floors",
+ "owner": "BG4JQQ",
+ "created": "2026-12-19T09:14:40Z",
+ "versions": [
+  {
+   "version": "1.1",
+   "published": "2026-12-19T09:14:40Z",
+   "issue": 81,
+   "by": "BG4JQQ",
+   "size": 14324,
+   "crc": "9F3C6224",
+   "sha256": "e08e21ce1f5d1494672cff725b08408243ab5f47283e6edcead52a95c3acc2ca",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png"
+   ],
+   "notes": "v1.1 harder challenge: faster auto-scroll and conveyors, quicker crumbling floors, narrower floors that tighten with depth, more spike plates, and reduced healing. Simulator verification: reaches floor 100 in about 78 seconds, TIME 01:17 / SCORE 2500 with 3 hearts remaining.",
+   "date": "2026-12-19"
+  }
+ ],
+ "updated": "2026-12-19T09:14:40Z"
+}

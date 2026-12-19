@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-19T05:16:20Z</updated>
+<updated>2026-12-19T09:14:40Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>ManVs100Floors 1.1</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/manvs100floors"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/manvs100floors/1.1</id>
+<updated>2026-12-19T09:14:40Z</updated>
+<author><name>BG4JQQ</name></author>
+<summary>Man vs. 100 Floors - falling arcade game - v1.1 harder challenge: faster auto-scroll and conveyors, quicker crumbling floors, narrower floors that tighten with depth, more spike plates, and reduced healing. Simulator verification: reaches floor 100 in about 78 seconds, TIME 01:17 / SCORE 2500 with 3 hearts remaining.</summary>
+</entry>
 <entry>
 <title>ZoneFlash 1.3</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/app/zoneflash"/>
@@ -243,13 +251,5 @@
 <updated>2026-12-15T17:42:04Z</updated>
 <author><name>phdlee</name></author>
 <summary>Watch list for the main screen: 8 channels, monitor, log - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>CEC Radio 1.6</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-radio"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-radio/1.6</id>
-<updated>2026-12-15T17:40:45Z</updated>
-<author><name>phdlee</name></author>
-<summary>Broadcast &amp; HF receiver: meters, spectrum, waterfall, FT8 / WSP - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
 </entry>
 </feed>
